@@ -1,4 +1,4 @@
-const EMAIL = "hello@manuelampim.com";
+const EMAIL = "emmanuelampim6@gmail.com";
 
 export default function Footer() {
   return (
@@ -15,7 +15,6 @@ export default function Footer() {
           <div className="footer-links" aria-label="Footer links">
             <a href="#work">Work</a>
             <a href="#about">About</a>
-            <a href="#process">Process</a>
             <a href="#contact">Contact</a>
             <a href={`mailto:${EMAIL}`}>Email</a>
           </div>

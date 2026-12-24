@@ -1,4 +1,4 @@
-const EMAIL = "hello@manuelampim.com";
+const EMAIL = "emmanuelampim6@gmail.com";
 const WHATSAPP = "https://wa.me/233245902089";
 
 export default function Contact() {

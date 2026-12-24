@@ -82,18 +82,6 @@ export const projects = [
     presentation: "compact",
   },
   {
-    id: "long-term-rentals",
-    title: "Long-Term Rentals",
-    description:
-      "A long-term rental platform designed around tenant, landlord, student and administrator experiences.",
-    status: "Platform build",
-    context:
-      "Designed around distinct roles for tenants, landlords, students and administrators, with property listing and management workflows.",
-    stack: ["React", "Node.js", "MySQL", "Sequelize"],
-    link: null,
-    presentation: "compact",
-  },
-  {
     id: "security-services",
     title: "Security Services",
     description:
