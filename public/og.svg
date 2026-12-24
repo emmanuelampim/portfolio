@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 630" role="img" aria-label="manuel.dev">
+  <rect width="1200" height="630" fill="#000"/>
+  <g fill="none" stroke="#fff" stroke-width="10" transform="translate(120 165) scale(1.5)">
+    <path d="M40 30H95C150 30 175 60 175 100S150 170 95 170H40Z"/>
+    <path d="M40 170V30L100 110L160 30V170"/>
+  </g>
+  <text x="470" y="300" fill="#fff" font-family="Manrope, Arial, sans-serif" font-size="72" font-weight="500">manuel.dev</text>
+  <text x="470" y="355" fill="#a8a8a8" font-family="Manrope, Arial, sans-serif" font-size="28" font-weight="400">Full-stack developer and product builder</text>
+  <line x1="470" y1="395" x2="980" y2="395" stroke="#2a2a2a" stroke-width="1"/>
+  <text x="470" y="440" fill="#7a7a7a" font-family="'JetBrains Mono', monospace" font-size="20">From idea to deployment, line by line.</text>
+</svg>

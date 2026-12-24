@@ -1,48 +1,62 @@
-import { motion } from "framer-motion";
-
 export default function About() {
   return (
-    <section id="about" className="max-w-6xl mx-auto px-8 py-28 md:py-36 border-t border-white/10">
-      <div className="grid md:grid-cols-2 gap-12 items-start">
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7 }}
-        >
-          <p className="font-mono text-xs tracking-[0.2em] text-accent mb-4">
-            ABOUT
-          </p>
-          <h2 className="text-4xl md:text-5xl font-semibold tracking-tight">
-            Based in Accra. Building for how businesses actually run here.
-          </h2>
-        </motion.div>
+    <section className="section about-section" id="about" aria-labelledby="about-heading">
+      <div className="container">
+        <div className="section-header">
+          <p className="section-label">About</p>
+          <div className="section-header-main">
+            <h2 className="section-heading" id="about-heading">
+              Software built around the problem it needs to solve.
+            </h2>
+          </div>
+        </div>
 
-        <motion.div
-          initial={{ opacity: 0, y: 20 }}
-          whileInView={{ opacity: 1, y: 0 }}
-          viewport={{ once: true }}
-          transition={{ duration: 0.7, delay: 0.15 }}
-          className="text-paper-dim text-lg leading-relaxed space-y-5"
-        >
-          <p>
-            I build full-stack web platforms, React,
-            Node.js and MySQL, Deployment and hosted end to end,
-            shared infrastructure that keeps costs realistic for
-            growing businesses.
+        <div className="about-layout">
+          <p className="about-statement">
+            I work across frontend, backend, data and deployment
+            <span> to turn product ideas into working systems.</span>
           </p>
-          <p>
-            The work that matters most to me is the kind used by people who
-            aren't developers: shop staff running a POS at the end of a long
-            day, landlords checking on a listing from their phone. Software
-            that has to just work, without a manual.
-          </p>
-          <p>
-            If you're building something and need it done properly from
-            first sketch to a live domain that's the conversation I want
-            to have.
-          </p>
-        </motion.div>
+
+          <div className="about-body">
+            <p>
+              I build full-stack web applications and products for businesses,
+              founders and teams that need software people can actually use. My
+              work spans interface design, application logic, databases and
+              deployment, so the product is considered as a whole rather than as
+              disconnected parts.
+            </p>
+            <p>
+              I am interested in software that solves practical problems. That
+              means paying attention to how a shop worker, landlord, manager or
+              customer will use the product, then making the technical decisions
+              that support that experience.
+            </p>
+            <p>
+              I approach development as a product-building process: understand
+              the problem, shape the system, build it carefully, and ship
+              something dependable.
+            </p>
+
+            <dl className="about-details">
+              <div className="about-detail">
+                <dt>Location</dt>
+                <dd>Accra, Ghana</dd>
+              </div>
+              <div className="about-detail">
+                <dt>Focus</dt>
+                <dd>Web applications, platforms, business systems</dd>
+              </div>
+              <div className="about-detail">
+                <dt>Practice</dt>
+                <dd>Frontend, backend, databases, deployment</dd>
+              </div>
+              <div className="about-detail">
+                <dt>Approach</dt>
+                <dd>Product thinking with technical execution</dd>
+              </div>
+            </dl>
+          </div>
+        </div>
       </div>
     </section>
   );

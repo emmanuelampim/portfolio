@@ -1,40 +1,59 @@
-import { motion } from "framer-motion";
+const EMAIL = "hello@manuelampim.com";
+const WHATSAPP = "https://wa.me/233245902089";
 
 export default function Contact() {
   return (
-    <section id="contact" className="max-w-6xl mx-auto px-8 py-28 md:py-40 border-t border-white/10">
-      <motion.div
-        initial={{ opacity: 0, y: 20 }}
-        whileInView={{ opacity: 1, y: 0 }}
-        viewport={{ once: true }}
-        transition={{ duration: 0.7 }}
-        className="text-center"
-      >
-        <p className="font-mono text-xs tracking-[0.2em] text-accent mb-6">
-          GET IN TOUCH
-        </p>
-        <h2 className="text-5xl md:text-7xl font-semibold tracking-tight max-w-3xl mx-auto leading-[1.05]">
-          Have a project in mind?
-        </h2>
-        <p className="text-paper-dim text-lg mt-6 max-w-lg mx-auto">
-          Tell me what you're building. I'll reply within a day with next steps.
-        </p>
+    <section className="section contact-section" id="contact" aria-labelledby="contact-heading">
+      <div className="container">
+        <div className="contact-layout">
+          <div className="contact-main">
+            <p className="section-label">Contact</p>
+            <h2 className="contact-heading" id="contact-heading">
+              Have a product to build?
+              <span> Let&apos;s talk.</span>
+            </h2>
+          </div>
 
-        <div className="mt-10 flex flex-col sm:flex-row items-center justify-center gap-4">
-          <a
-            href="mailto:hello@manuelampim.com"
-            className="px-7 py-3.5 rounded-full bg-paper text-ink font-medium text-sm hover:bg-accent hover:text-white transition-colors"
-          >
-            emmanuelampim6@gmail.com
-          </a>
-          <a
-            href="https://wa.me/233245902089"
-            className="px-7 py-3.5 rounded-full border border-white/15 text-paper font-medium text-sm hover:border-white/40 transition-colors"
-          >
-            Message on WhatsApp
-          </a>
+          <div className="contact-meta">
+            <p className="contact-copy">
+              If you need a web application, platform or business system built
+              properly, send a message with the context. I&apos;ll reply with the
+              next practical step.
+            </p>
+
+            <div className="contact-actions">
+              <a className="btn btn-solid" href={`mailto:${EMAIL}`}>
+                Email me
+              </a>
+              <a
+                className="btn btn-outline"
+                href={WHATSAPP}
+                target="_blank"
+                rel="noreferrer noopener"
+              >
+                WhatsApp
+              </a>
+            </div>
+
+            <div className="contact-details">
+              <div className="contact-detail">
+                <span className="contact-detail-label">Email</span>
+                <a href={`mailto:${EMAIL}`}>{EMAIL}</a>
+              </div>
+              <div className="contact-detail">
+                <span className="contact-detail-label">WhatsApp</span>
+                <a href={WHATSAPP} target="_blank" rel="noreferrer noopener">
+                  +233 245 902 089
+                </a>
+              </div>
+              <div className="contact-detail">
+                <span className="contact-detail-label">Location</span>
+                <span>Accra, Ghana</span>
+              </div>
+            </div>
+          </div>
         </div>
-      </motion.div>
+      </div>
     </section>
   );
 }

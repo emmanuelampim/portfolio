@@ -1,12 +1,26 @@
+const EMAIL = "hello@manuelampim.com";
+
 export default function Footer() {
   return (
-    <footer className="max-w-6xl mx-auto px-8 py-10 border-t border-white/10 flex flex-col sm:flex-row justify-between items-center gap-4">
-      <span className="font-mono text-xs text-paper-dim">
-        © {new Date().getFullYear()} MANUEL AMPIM
-      </span>
-      <div className="flex gap-6 font-mono text-xs text-paper-dim">
-        <a href="https://github.com" className="hover:text-paper transition-colors">GITHUB</a>
-        <a href="https://linkedin.com" className="hover:text-paper transition-colors">LINKEDIN</a>
+    <footer className="site-footer">
+      <div className="footer-inner">
+        <div className="footer-brand">
+          <p className="footer-brand-name">manuel.dev</p>
+          <p>
+            Full-stack developer and product builder based in Accra, Ghana.
+          </p>
+        </div>
+
+        <div className="footer-right">
+          <div className="footer-links" aria-label="Footer links">
+            <a href="#work">Work</a>
+            <a href="#about">About</a>
+            <a href="#process">Process</a>
+            <a href="#contact">Contact</a>
+            <a href={`mailto:${EMAIL}`}>Email</a>
+          </div>
+          <p className="footer-copy">© {new Date().getFullYear()} manuel.dev</p>
+        </div>
       </div>
     </footer>
   );
