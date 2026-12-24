@@ -93,15 +93,4 @@ export const projects = [
     link: null,
     presentation: "compact",
   },
-  {
-    id: "manuel-dev-logo",
-    title: "manuel.dev logo",
-    description:
-      "My personal developer identity. The letters M and D are fused into one monogram, drawn in a single line weight. They share the left upright, the M's V sits inside the D, and the D's curve wraps around the M's right leg. White on black, with 'manuel.dev' set in Manrope Medium.",
-    status: "Identity",
-    context: null,
-    stack: ["Brand identity", "SVG", "Manrope"],
-    link: null,
-    presentation: "logo",
-  },
 ];
